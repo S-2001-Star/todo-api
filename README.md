@@ -50,7 +50,7 @@ todo-api/
 
 1. Clone the repo and go into the folder:
    ```
-   git clone https://github.com/<your-username>/todo-api.git
+   git clone https://github.com/S-2001-Star/todo-api.git
    cd todo-api
    ```
 2. Create and activate a virtual environment:
